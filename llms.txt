@@ -1,0 +1,89 @@
+# New York City Cyber Map
+
+> A free, open directory of the New York City cybersecurity ecosystem by Anshu Gupta: 21 security communities with organizers and activity status, 9 security conferences, 18 cybersecurity product companies and 6 service providers. Communities last checked 25 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+
+## Pages
+
+- [Home](https://anshug.github.io/nyc-cyber-map/): Overview of the map.
+- [Communities](https://anshug.github.io/nyc-cyber-map/communities/): Security communities, their organizers, links and most recent event found.
+- [Conferences](https://anshug.github.io/nyc-cyber-map/conferences/): Security conferences in 2027. [Calendar file](https://anshug.github.io/nyc-cyber-map/conferences-2027.ics)
+- [Companies](https://anshug.github.io/nyc-cyber-map/companies/): Cybersecurity product companies headquartered in the area.
+- [Service Providers](https://anshug.github.io/nyc-cyber-map/service-providers/): Security service providers headquartered in the area.
+
+## Data
+
+- [communities.csv](https://anshug.github.io/nyc-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/nyc-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/nyc-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/nyc-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/nyc-cyber-map/service-providers.csv)
+- [Source on GitHub](https://github.com/anshug/nyc-cyber-map)
+
+## Communities
+
+- [OWASP New York City Chapter](https://owasp.org/chapters/new-york-city): status Active
+- [ISACA New York Metropolitan Chapter](https://engage.isaca.org/newyorkmetropolitanchapter/home): status Active
+- [ISC2 New York City and Long Island Chapter](https://isc2chapter-liny.org/): status Active
+- [ISSA New York Metro Chapter](https://www.issa.nyc/): status Active
+- [WiCyS NY Metro Affiliate](https://sites.google.com/wicys.org/wicysnymetro/): status Active
+- [Women's Society of Cyberjutsu, NYC Chapter](https://womenscyberjutsu.org/group/NYC): status Active
+- [Hack Manhattan: Red Team Study Group and Locksport](https://hackmanhattan.com/): status Active
+- [NYSEC and Brooklyn NYSEC](http://nysec.io/): status Active
+- [NYC2600](https://nyc2600.net/): status Active
+- [DC862 (DEF CON Group 862)](https://www.meetup.com/defcon862/): status Active
+- [DC908 (DEF CON Group Westfield)](https://defcon908.org/): status Active
+- [Cloud Security Meetup New York](https://www.meetup.com/cloud-security-meetup-new-york/): status Active
+- [IAPP KnowledgeNet, New York](https://iapp.org/community/iapp-chapters/new-york-ny): status Quiet
+- [DC212 (DEF CON Group New York City)](https://dc212.nyc/): status Quiet
+- [Empire Hacking](https://www.meetup.com/empire-hacking/): status Quiet
+- [AI Security Engineers, New York](https://www.meetup.com/ai-security-engineers-nyc/): status Quiet
+- [Google Cloud Security User Group, New York City](https://usergroups.security.googlecloudcommunity.com/new-york-city-user-group/): status Quiet
+- [The Sprawl](https://luma.com/j2qicm35): status Quiet
+- [InfraGard New York City Metro](https://www.nym-infragard.us/): status Unconfirmed
+- [Cloud Security Alliance, New York Metro Chapter](https://cloudsecurityalliance.org/chapters/new-york-metro-chapter): status Unconfirmed
+- [NYC Cybersecurity (Meetup)](https://www.meetup.com/nyc-cybersecurity/): status Dormant
+
+## Conferences
+
+- [The Official Cybersecurity Summit: New York (winter)](https://cybersecuritysummit.com/summits/): Feb 23, 2027, Manhattan
+- [GPSEC New York City](https://go.guidepointsecurity.com/GPSEC-NYC.html): Apr 27, 2027, New York City
+- [International Conference on Cyber Security (ICCS)](https://www.fordham.edu/gabelli-school-of-business/faculty/research-centers/center-for-professional-accounting-practices/news-and-events/future-events/the-international-conference-on-cyber-security/): Jun 21-23, 2027, Manhattan
+- [HOPE](https://www.hope.net/): Aug 13-15, 2027, Manhattan
+- [The Official Cybersecurity Summit: New York (fall)](https://cybersecuritysummit.com/summits/): Nov 4, 2027, Manhattan
+- [Summercon](https://www.summercon.org/): Usually July; 2027 date not announced, Brooklyn
+- [BSidesNYC](https://bsidesnyc.org/): Usually mid-October; 2027 date not announced, Manhattan
+- [SecureWorld New York City](https://events.secureworld.io/): Usually late October; 2027 date not announced, Manhattan
+- [NY Metro Joint Cyber Security Conference](https://infosecurity.nyc/): Usually late October or early November; 2027 date not announced, Manhattan
+
+## Companies
+
+- [Adaptive Security](https://adaptivesecurity.com): Human risk and awareness, New York
+- [Axonius](https://axonius.com): Vulnerability and exposure management, New York
+- [BigID](https://bigid.com): Data security and privacy, New York
+- [Chainalysis](https://chainalysis.com): Blockchain security, New York
+- [Claroty](https://claroty.com): Industrial and device security, New York
+- [CLEAR](https://www.clearme.com): Fraud and identity verification, New York
+- [Complyance](https://complyance.com): Governance, risk and compliance, New York
+- [Cyera](https://cyera.com): Data security and privacy, New York
+- [Dashlane](https://dashlane.com): Identity and access, New York
+- [Dataminr](https://dataminr.com): Threat intelligence, New York
+- [iVerify](https://iverify.com): Industrial and device security, Long Island City
+- [Linx Security](https://www.linx.security): Identity and access, New York
+- [Oligo Security](https://oligo.security): Application security, New York
+- [Outtake](https://outtake.ai): Threat intelligence, Brooklyn
+- [Runlayer](https://runlayer.com): AI security, New York
+- [SecurityScorecard](https://securityscorecard.com): Governance, risk and compliance, New York
+- [Semperis](https://semperis.com): Identity and access, Hoboken, NJ
+- [Sentra](https://sentra.io): Data security and privacy, New York
+
+## Service Providers
+
+- [BlueVoyant](https://bluevoyant.com): Managed security, New York
+- [CertiK](https://certik.com): Penetration testing and application security, New York
+- [Elteni](https://elteni.com): Security consulting, Garden City Park
+- [Include Security](https://includesecurity.com): Penetration testing and application security, Brooklyn
+- [Kroll](https://www.kroll.com): Incident response, New York
+- [Trail of Bits](https://trailofbits.com): Penetration testing and application security, New York
+
+## Related
+
+- [Bay Area Cyber Map](https://anshug.github.io/bay-area-cyber-map/)
+- [Washington DC Cyber Map](https://anshug.github.io/washington-dc-cyber-map/)
+- [Boston Cyber Map](https://anshug.github.io/boston-cyber-map/)
+- [Anshu Gupta](https://www.anshugupta.com/)
