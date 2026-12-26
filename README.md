@@ -1,0 +1,227 @@
+![NYC Cyber Map: security communities, conferences and companies in the New York City area. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
+
+# NYC Cyber Map
+
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/anshug/nyc-cyber-map)](https://github.com/anshug/nyc-cyber-map/stargazers)
+
+**21 cybersecurity and privacy communities in the New York City area, with their officers, links and last known activity, plus 9 local conferences, 18 product companies and 6 service providers.** For anyone looking for a local chapter, a meetup, a speaking slot, a vendor or an employer.
+
+**[Website](https://anshug.github.io/nyc-cyber-map/)** | [Communities, with search and filters](https://anshug.github.io/nyc-cyber-map/communities/) | [Conferences](https://anshug.github.io/nyc-cyber-map/conferences/) | [Companies](https://anshug.github.io/nyc-cyber-map/companies/) | [Service providers](https://anshug.github.io/nyc-cyber-map/service-providers/) | [Calendar file (.ics)](https://anshug.github.io/nyc-cyber-map/conferences-2027.ics) | [Add or correct an entry](#add-or-correct-an-entry)
+
+If the list helps you, please star the repo. It helps other security people find it.
+
+Curated by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/), founder of [Tejas Cyber Network](https://www.tejascybernetwork.com).
+
+Checked 25 December 2026.
+
+## How status is decided
+
+| Status | Meaning | Count |
+|---|---|---|
+| Active | A dated event since September 1, 2026, or one scheduled ahead | 11 |
+| Quiet | The last dated event found was between January and August 2026 | 7 |
+| Unconfirmed | Has a current site or standing schedule, but no recent dated event could be found in public | 2 |
+| Dormant | No event found for two years or more | 1 |
+
+Each last activity links to its source. Status describes public evidence, not the quality of a community.
+
+## Communities
+
+Select **About** under a name for what the community does, when it meets and who can join. Officers are as listed by each community. **†** means the community's site gives no LinkedIn link, so the profile was matched by name and role from a web search. A name with no link means no confident match was found.
+
+### Active (11)
+
+| Community | Links | Officers | Last and next activity | Notes |
+|---|---|---|---|---|
+| **OWASP New York City Chapter**<br>New York City<details><summary>About</summary>Application security community with about 2,000 Meetup members.<br><b>Meets:</b> Irregular: online talks, in-person meetups and booths at other conferences<br><b>Who:</b> Free and open to all</details> | [Website](https://owasp.org/chapters/new-york-city)<br>[Meetup](https://www.meetup.com/owasp-new-york-city-chapter/) | [Guy Osa](https://www.linkedin.com/in/guyosa), Chapter Leader<br>[Zoe Braiterman](https://www.linkedin.com/in/zoebraiterman), Chapter Leader | Dec 9, 2026: [Financial Services AI Security Forum, with CyberRisk Alliance](https://www.meetup.com/owasp-new-york-city-chapter/events/317668826/) | The latest events are partner conferences. The site showed no upcoming chapter meeting when checked. |
+| **ISACA New York Metropolitan Chapter**<br>New York City<details><summary>About</summary>IT audit, risk, governance and security chapter with about 4,000 members. ISACA&#x27;s largest chapter, by its own account.<br><b>Meets:</b> Seasonal member events in Manhattan, plus online training and webinars<br><b>Who:</b> Open to all; member discounts</details> | [Website](https://engage.isaca.org/newyorkmetropolitanchapter/home)<br>[LinkedIn](https://www.linkedin.com/company/isacanymetro/)<br>[Events](https://engage.isaca.org/newyorkmetropolitanchapter/events/calendar) | Teena Bacchus, President<br>Alyssa Vumbaco, Vice President<br>Eugene Levin, Vice President<details><summary>11 more</summary>Sanjeev Vohra, Treasurer<br>Christeen Russell, Secretary and SheLeadsTech<br>Jason Rofsky, Secretary and Membership<br>Tim Mortimer, Immediate Past President<br>Aleksey Bazay, Marketing<br>Jotham Nyamari, Audit<br>Karen Alexander, Audit<br>Marguerite McCarthy, Audit<br>Japneet Kaur, Membership<br>Ashley Mangar, Academic Relations<br>Iqra Malik, Academic Relations</details> | Sep 24, 2026: [Fall Membership Event, Empire State Building](https://securitycalendar.com/new-york-ny.html)<br>Next: [Jan 13, 2027: FORGE 2027; Jan 29: case study competition](https://engage.isaca.org/newyorkmetropolitanchapter/events/calendar) | Co-organizes the NY Metro Joint Cyber Security Conference. |
+| **ISC2 New York City and Long Island Chapter**<br>New York City and Long Island<details><summary>About</summary>ISC2 chapter for the city and Long Island. Also runs a yearly capture-the-flag event.<br><b>Meets:</b> Roughly monthly on a weekday evening, in Manhattan and Dix Hills at the same time, and online<br><b>Who:</b> Guests welcome for a small fee; dues for members</details> | [Website](https://isc2chapter-liny.org/)<br>[Events](https://isc2chapter-liny.org/all-events/) | [Isaac Salles](https://www.linkedin.com/in/isaac-salles-cissp-ccsp-6567a717/), President<br>[Marv Stein](https://www.linkedin.com/in/marvin-stein-6a867b4/), Vice President<br>[Dennis Schaefer](https://www.linkedin.com/in/dennis-schaefer-cissp-7427b943/), Treasurer<details><summary>7 more</summary><a href="https://www.linkedin.com/in/michaelfarinaccio">Michael Farinaccio</a>, Secretary<br><a href="https://www.linkedin.com/in/elhtahirousow/">Elhadj Sow</a>, Membership<br><a href="https://www.linkedin.com/in/mopalinski/">Mateusz Opalinski</a>, Director, Education<br><a href="https://www.linkedin.com/in/jose-luis-enchautegui-cissp/">Jose Enchautegui</a>, Director, Sponsorships<br><a href="https://www.linkedin.com/in/phillip-martin-mba-sscp-5baa387/">Phillip Martin</a>, Director, Social Media and Web<br><a href="https://www.linkedin.com/in/gluckmanm/">Mike Gluckman</a>, President Emeritus<br><a href="https://www.linkedin.com/in/billlondon/">Bill London</a>, Founder</details> | Oct 20, 2026: [October chapter meeting](https://isc2chapter-liny.org/all-events/) | The October meeting was listed by the chapter; no recap was found. No later meeting was posted when checked. |
+| **ISSA New York Metro Chapter**<br>New York City<details><summary>About</summary>Chapter of the Information Systems Security Association. Its main activity is the NY Metro Joint Cyber Security Conference.<br><b>Meets:</b> Mainly the yearly joint conference<br><b>Who:</b> Open to all; paid membership available</details> | [Website](https://www.issa.nyc/)<br>[Conference](https://infosecurity.nyc/) | None published | Nov 5, 2026: [NY Metro Joint Cyber Security Conference](https://securitycalendar.com/new-york-ny.html) | No officers or regular chapter meetings are published on the site. |
+| **WiCyS NY Metro Affiliate**<br>New York City<details><summary>About</summary>Local affiliate of Women in CyberSecurity.<br><b>Meets:</b> Evening mixers, panels and workshops, plus partner conferences<br><b>Who:</b> Open to all, allies included</details> | [Website](https://sites.google.com/wicys.org/wicysnymetro/)<br>[Events](https://sites.google.com/wicys.org/wicysnymetro/events) | [Kathleen Krasniqi](https://www.linkedin.com/in/kathleenkrasniqi/)†, President<br>Alyssa Vumbaco, Vice President<br>Christie Vazquez, Treasurer and Advisor<details><summary>2 more</summary>Gladys Veronica Juca, Secretary and Communications<br>Ridhima Agarwal, Social Media and Digital Engagement</details> | Dec 9, 2026: [Financial Services AI Security Forum (partner event)](https://sites.google.com/wicys.org/wicysnymetro/events) | Most autumn 2026 listings are partner conferences. |
+| **Hack Manhattan: Red Team Study Group and Locksport**<br>Manhattan<details><summary>About</summary>Community hackerspace that hosts an ethical red teaming study group and a lockpicking workshop.<br><b>Meets:</b> Study group every other Saturday, 6 pm; locksport every other Sunday, 7 pm; 34 West 37th St<br><b>Who:</b> Free and open to all</details> | [Website](https://hackmanhattan.com/)<br>[Meetup](https://www.meetup.com/hackmanhattan/) | None published | Dec 22, 2026: [Open House](https://www.meetup.com/hackmanhattan/events/317679714/)<br>Next: [Dec 26, 2026: NYC Red Team Study Group](https://www.meetup.com/hackmanhattan/events/316229060/) | A general hackerspace. More than 9,400 Meetup members. |
+| **NYSEC and Brooklyn NYSEC**<br>Manhattan and Brooklyn<details><summary>About</summary>Informal drinks meetup for security people, running since 2006.<br><b>Meets:</b> Third Tuesday, 6 pm, at d.b.a., 41 1st Ave; fifth Tuesdays at Someday Bar, Brooklyn<br><b>Who:</b> Free and open to all</details> | [Website](http://nysec.io/)<br>[Calendar](http://nysec.io/) | None published | Sep 15, 2026: [Monthly meetup, Manhattan](https://securitycalendar.com/new-york-ny.html)<br>Next: [Dec 29, 2026: Brooklyn NYSEC; Jan 19, 2027: NYSEC](http://nysec.io/) | No RSVP and no program. The next dates follow the posted schedule. |
+| **NYC2600**<br>Manhattan<details><summary>About</summary>New York&#x27;s 2600 hacker meeting.<br><b>Meets:</b> First Friday, 5 pm, Citigroup Center food court, 53rd St and Lexington Ave<br><b>Who:</b> Free and open to all</details> | [Website](https://nyc2600.net/)<br>[Website](https://nyc2600.net/) | None published | Sep 4, 2026: [Monthly meeting](https://securitycalendar.com/new-york-ny.html)<br>Next: [Jan 1, 2027: first-Friday meeting, by schedule](https://securitycalendar.com/new-york-ny.html) | January's date falls on New Year's Day, so confirm first. |
+| **DC862 (DEF CON Group 862)**<br>North Jersey<details><summary>About</summary>DEF CON group for northern New Jersey.<br><b>Meets:</b> Usually the first Friday, 7 pm; venues rotate and some meetings are on Discord<br><b>Who:</b> Free and open to all</details> | [Website](https://www.meetup.com/defcon862/)<br>[Meetup](https://www.meetup.com/defcon862/) | None published | Dec 4, 2026: [Holiday Party 2026](https://www.meetup.com/defcon862/events/317266306/)<br>Next: [Jan 1, 2027: New Year, New Meeting](https://www.meetup.com/defcon862/events/317740274/) | No officers published. |
+| **DC908 (DEF CON Group Westfield)**<br>Westfield, New Jersey<details><summary>About</summary>DEF CON group with talks, trivia nights and hands-on workshops.<br><b>Meets:</b> Roughly monthly talks and workshops, mostly Thursday evenings<br><b>Who:</b> Free and open to all</details> | [Website](https://defcon908.org/)<br>[Events](https://defcon908.org/) | None published | Nov 19, 2026: [Talk: The Com and the Cybercrime Ecosystem](https://defcon908.org/) | No officers published. |
+| **Cloud Security Meetup New York**<br>Manhattan<details><summary>About</summary>Cloud security meetup run by the Cloud Security Podcast team.<br><b>Meets:</b> Irregular meetups and cross-listed events<br><b>Who:</b> Free and open to all</details> | [Website](https://www.meetup.com/cloud-security-meetup-new-york/)<br>[Meetup](https://www.meetup.com/cloud-security-meetup-new-york/) | None published | Dec 18, 2026: [Happy hour with Leap Trace Consulting](https://www.meetup.com/cloud-security-meetup-new-york/events/317792785/) | Several listings are other organizers' events. |
+
+### Quiet (7)
+
+| Community | Links | Officers | Last and next activity | Notes |
+|---|---|---|---|---|
+| **IAPP KnowledgeNet, New York**<br>New York City<details><summary>About</summary>Privacy and AI governance professionals.<br><b>Meets:</b> Irregular evening panels at member firms<br><b>Who:</b> IAPP members</details> | [Website](https://iapp.org/community/iapp-chapters/new-york-ny)<br>[Chapter&nbsp;page](https://iapp.org/community/iapp-chapters/new-york-ny) | Yelena Ambartsumian, Chapter Chair<br>Seth Litwack, Chapter Chair<br>Eduardo Monteverde, Chapter Chair<details><summary>3 more</summary>Deborah Nitka, Chapter Chair<br>Melanie Selvadurai, Chapter Chair<br>Devanshi Shah, Associate Chair</details> | Feb 10, 2026: [Health data privacy panel at Orrick](https://securitycalendar.com/new-york-ny.html) | No meetings were scheduled when checked. |
+| **Women's Society of Cyberjutsu, NYC Chapter**<br>New York City<details><summary>About</summary>Local chapter of a national nonprofit for women in cybersecurity.<br><b>Meets:</b> Irregular networking sessions<br><b>Who:</b> Open to all; paid membership available</details> | [Website](https://womenscyberjutsu.org/group/NYC)<br>[Chapter&nbsp;page](https://womenscyberjutsu.org/group/NYC) | None published | Aug 27, 2026: [End of Summer Networking Mixer](https://securitycalendar.com/new-york-ny.html) | The event date comes from SecurityCalendar.com, not the chapter's own site. |
+| **DC212 (DEF CON Group New York City)**<br>Manhattan<details><summary>About</summary>New York City&#x27;s DEF CON group.<br><b>Meets:</b> Every one to two months, 7 pm, usually at Fat Cat Fab Lab<br><b>Who:</b> Free and open to all</details> | [Website](https://dc212.nyc/)<br>[Meetup](https://www.meetup.com/defcon212/) | None published | Jun 19, 2026: [Meeting 46: The Hiatus is Over](https://securitycalendar.com/new-york-ny.html) | The Meetup group is private; join it to see events. |
+| **Empire Hacking**<br>New York City<details><summary>About</summary>Technical security talks hosted by Trail of Bits.<br><b>Meets:</b> Irregular; one event a year recently<br><b>Who:</b> Free and open to all</details> | [Website](https://www.meetup.com/empire-hacking/)<br>[Meetup](https://www.meetup.com/empire-hacking/) | None published | Aug 11, 2026: [Trail of Bits summer intern presentations](https://www.meetup.com/empire-hacking/events/315808917/) | About 1,500 Meetup members. |
+| **AI Security Engineers, New York**<br>New York City<details><summary>About</summary>Local chapter of a community for people who secure AI applications.<br><b>Meets:</b> Occasional meetups and online sessions<br><b>Who:</b> Free and open to all</details> | [Website](https://www.meetup.com/ai-security-engineers-nyc/)<br>[Meetup](https://www.meetup.com/ai-security-engineers-nyc/) | None published | Aug 11, 2026: [Remediation Agents Demystified](https://www.meetup.com/ai-security-engineers-nyc/events/315616351/) | Sponsored by Snyk. No officers named. |
+| **Google Cloud Security User Group, New York City**<br>Manhattan<details><summary>About</summary>User group run by Google.<br><b>Meets:</b> Quarterly, at Google&#x27;s New York offices<br><b>Who:</b> Google Cloud Security customers and practitioners</details> | [Website](https://usergroups.security.googlecloudcommunity.com/new-york-city-user-group/)<br>[Events](https://usergroups.security.googlecloudcommunity.com/new-york-city-user-group/) | None published | Mar 11, 2026: [Mandiant Community Night](https://securitycalendar.com/new-york-ny.html) | Run by a vendor. |
+| **The Sprawl**<br>New York City<details><summary>About</summary>Small series of technical security talks.<br><b>Meets:</b> Technical talks about every two months<br><b>Who:</b> Registration required</details> | [Website](https://luma.com/j2qicm35)<br>[Luma](https://luma.com/j2qicm35) | None published | Feb 5, 2026: [Edition 0x3](https://luma.com/j2qicm35) | No later edition was found. |
+
+### Unconfirmed (2)
+
+| Community | Links | Officers | Last and next activity | Notes |
+|---|---|---|---|---|
+| **InfraGard New York City Metro**<br>New York City<details><summary>About</summary>Partnership between the FBI and the private sector on protecting critical infrastructure.<br><b>Meets:</b> Member meetings are not posted publicly<br><b>Who:</b> US citizens, after FBI vetting</details> | [Website](https://www.nym-infragard.us/)<br>[Website](https://www.nym-infragard.us/) | None published | Oct 30, 2025: [NY Metro Joint Cyber Security Conference 2025 (co-organizer)](https://securitycalendar.com/new-york-ny.html) | Events are announced to members only. |
+| **Cloud Security Alliance, New York Metro Chapter**<br>New York, New Jersey and Connecticut<details><summary>About</summary>Local chapter of the Cloud Security Alliance.<br><b>Meets:</b> No dated event published<br><b>Who:</b> Free and open to all</details> | [Website](https://cloudsecurityalliance.org/chapters/new-york-metro-chapter)<br>[Meetup](https://www.meetup.com/cloud-security-alliance-ny-metro/) | None published | No dated event found | The chapter page names no officers and its Meetup page shows no events. |
+
+### Dormant (1)
+
+| Community | Links | Officers | Last and next activity | Notes |
+|---|---|---|---|---|
+| **NYC Cybersecurity (Meetup)**<br>New York City<details><summary>About</summary>Meetup group that relaunched in November 2024 and has posted nothing since.<br><b>Meets:</b> No current schedule<br><b>Who:</b> Free and open to all</details> | [Website](https://www.meetup.com/nyc-cybersecurity/)<br>[Meetup](https://www.meetup.com/nyc-cybersecurity/) | None published | Nov 21, 2024: [Overcoming Secrets sprawl talk](https://www.meetup.com/nyc-cybersecurity/events/304539476/) |  |
+
+## Conferences in the New York City area
+
+| Conference | Dates | City | CFP | About |
+|---|---|---|---|---|
+| [**The Official Cybersecurity Summit: New York (winter)**](https://cybersecuritysummit.com/summits/) | Feb 23, 2027 | Manhattan | - | Executive summit run by CyberRisk Alliance. |
+| [**GPSEC New York City**](https://go.guidepointsecurity.com/GPSEC-NYC.html) | Apr 27, 2027 | New York City | - | One-day conference run by GuidePoint Security. Registration is by request. |
+| [**International Conference on Cyber Security (ICCS)**](https://www.fordham.edu/gabelli-school-of-business/faculty/research-centers/center-for-professional-accounting-practices/news-and-events/future-events/the-international-conference-on-cyber-security/) | Jun 21-23, 2027 | Manhattan | - | Conference run by Fordham's Gabelli School of Business. Admission is by approval. |
+| [**HOPE**](https://www.hope.net/) | Aug 13-15, 2027 | Manhattan | - | The 18th Hackers On Planet Earth conference, run by a nonprofit. |
+| [**The Official Cybersecurity Summit: New York (fall)**](https://cybersecuritysummit.com/summits/) | Nov 4, 2027 | Manhattan | - | Executive summit run by CyberRisk Alliance. |
+| [**Summercon**](https://www.summercon.org/) | Usually July; 2027 date not announced | Brooklyn | - | Long-running hacker conference. |
+| [**BSidesNYC**](https://bsidesnyc.org/) | Usually mid-October; 2027 date not announced | Manhattan | - | Volunteer-run community conference. |
+| [**SecureWorld New York City**](https://events.secureworld.io/) | Usually late October; 2027 date not announced | Manhattan | - | One-day regional conference with an exhibit hall. |
+| [**NY Metro Joint Cyber Security Conference**](https://infosecurity.nyc/) | Usually late October or early November; 2027 date not announced | Manhattan | - | Run jointly by local chapters, including ISSA, ISACA, ISC2, OWASP and InfraGard. |
+
+HOPE and Summercon are the long-running hacker conferences here. BSides Connecticut, in Fairfield, usually runs in late September.
+
+For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github.com/anshug/global-cybersecurity-conferences).
+
+## Companies with headquarters in the New York City area
+
+[Search and filter them on the website](https://anshug.github.io/nyc-cyber-map/companies/). The city links to its source: the company's own site or its SEC filings. Companies known to have been acquired are left out. The list is not complete, so please [suggest one that is missing](https://github.com/anshug/nyc-cyber-map/issues).
+
+**AI security (1)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Runlayer](https://runlayer.com) | [New York](https://runlayer.com/privacy) | [LinkedIn](https://www.linkedin.com/company/runlayer/) | - |
+
+**Application security (1)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Oligo Security](https://oligo.security) | [New York](https://oligo.security/contact-us) | [LinkedIn](https://www.linkedin.com/company/oligo-security/) | - |
+
+**Blockchain security (1)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Chainalysis](https://chainalysis.com) | [New York](https://chainalysis.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/chainalysis/) | - |
+
+**Data security and privacy (3)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [BigID](https://bigid.com) | [New York](https://bigid.com/contact) | [LinkedIn](https://www.linkedin.com/company/bigid/) | - |
+| [Cyera](https://cyera.com) | [New York](https://cyera.com/contact) | [LinkedIn](https://www.linkedin.com/company/cyera/) | - |
+| [Sentra](https://sentra.io) | [New York](https://sentra.io/contact) | [LinkedIn](https://www.linkedin.com/company/sentra-io/) | - |
+
+**Fraud and identity verification (1)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [CLEAR](https://www.clearme.com) | [New York](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001856314&type=10-K) | [LinkedIn](https://www.linkedin.com/company/clear-by-alclear-llc/) | - |
+
+**Governance, risk and compliance (2)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Complyance](https://complyance.com) | [New York](https://complyance.com/contact) | [LinkedIn](https://www.linkedin.com/company/complyancehq/) | - |
+| [SecurityScorecard](https://securityscorecard.com) | [New York](https://securityscorecard.com/contact) | [LinkedIn](https://www.linkedin.com/company/security-scorecard/) | - |
+
+**Human risk and awareness (1)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Adaptive Security](https://adaptivesecurity.com) | [New York](https://adaptivesecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/adaptivesecurity/) | - |
+
+**Identity and access (3)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Dashlane](https://dashlane.com) | [New York](https://dashlane.com/privacy) | [LinkedIn](https://www.linkedin.com/company/dashlane/) | - |
+| [Linx Security](https://www.linx.security) | [New York](https://www.linx.security/contact) | [LinkedIn](https://www.linkedin.com/company/linx-security/) | - |
+| [Semperis](https://semperis.com) | [Hoboken, NJ](https://semperis.com/contact) | [LinkedIn](https://www.linkedin.com/company/semperis/) | - |
+
+**Industrial and device security (2)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Claroty](https://claroty.com) | [New York](https://claroty.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/claroty/) | - |
+| [iVerify](https://iverify.com) | [Long Island City](https://iverify.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/iverify-mobile-edr/) | - |
+
+**Threat intelligence (2)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Dataminr](https://dataminr.com) | [New York](https://dataminr.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/dataminr/) | - |
+| [Outtake](https://outtake.ai) | [Brooklyn](https://outtake.ai/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/outtakeai/) | - |
+
+**Vulnerability and exposure management (1)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Axonius](https://axonius.com) | [New York](https://axonius.com/contact) | [LinkedIn](https://www.linkedin.com/company/axonius/) | - |
+
+## Service providers with headquarters in the New York City area
+
+Fixin Security is run by Anshu Gupta, who curates this list.
+
+**Incident response (1)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Kroll](https://www.kroll.com) | [New York](https://www.kroll.com/en/contact-us) | [LinkedIn](https://www.linkedin.com/company/kroll/) | - |
+
+**Managed security (1)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [BlueVoyant](https://bluevoyant.com) | [New York](https://bluevoyant.com/contact) | [LinkedIn](https://www.linkedin.com/company/bluevoyant/) | - |
+
+**Penetration testing and application security (3)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [CertiK](https://certik.com) | [New York](https://certik.com/company/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/certik/) | - |
+| [Include Security](https://includesecurity.com) | [Brooklyn](https://includesecurity.com) | [LinkedIn](https://www.linkedin.com/company/include-security-llc/) | - |
+| [Trail of Bits](https://trailofbits.com) | [New York](https://trailofbits.com/contact) | [LinkedIn](https://www.linkedin.com/company/trail-of-bits/) | - |
+
+**Security consulting (1)**
+
+| Company | City | LinkedIn | Notes |
+|---|---|---|---|
+| [Elteni](https://elteni.com) | [Garden City Park](https://elteni.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/elteni/) | - |
+
+## Other city maps
+
+[Bay Area Cyber Map](https://github.com/anshug/bay-area-cyber-map) | [Washington DC Cyber Map](https://github.com/anshug/washington-dc-cyber-map) | [Boston Cyber Map](https://github.com/anshug/boston-cyber-map)
+
+## Use the data
+
+- [communities.csv](communities.csv): one row per community
+- [officers.csv](officers.csv): one row per officer, with the page the name came from
+- [conferences.csv](conferences.csv): one row per conference
+- [companies.csv](companies.csv) and [service-providers.csv](service-providers.csv): one row per company, with the headquarters source
+- [conferences-2027.ics](https://anshug.github.io/nyc-cyber-map/conferences-2027.ics): import into Google Calendar, Outlook or Apple Calendar
+
+## Add or correct an entry
+
+[Open an issue](https://github.com/anshug/nyc-cyber-map/issues) with the community or company name, the change and a public link that supports it. For a pull request, edit the CSV files and run `python3 build.py`, which rebuilds this README, the web pages and the calendar file.
+
+Listed as an officer and want your entry changed or removed? Open an issue and it will be updated.
+
+## Things to know
+
+- Boards change, often in January. Check the community's own page before you contact someone.
+- Dates and venues change. Confirm on the official site before you travel.
+- A listing is not an endorsement.
+- Some past event dates come from [SecurityCalendar.com](https://securitycalendar.com/new-york-ny.html), and each one links to it.
+
+## License
+
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can use, share and adapt the list, including commercially, with attribution. For example: "NYC Cyber Map by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/), licensed under CC BY 4.0", with a link to the license and a note if you changed it.
+
+Copyright 2026 [Anshu Gupta](https://www.linkedin.com/in/fromanshu/). Provided as is, without warranty of any kind.

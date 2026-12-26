@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//anshug//nyc-cyber-map//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:NYC Security Conferences 2027
+BEGIN:VEVENT
+UID:the-official-cybersecurity-summit-new-york-winter-2027@nyc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:The Official Cybersecurity Summit: New York (winter)
+LOCATION:Sheraton New York Times Square\, Manhattan
+URL:https://cybersecuritysummit.com/summits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gpsec-new-york-city-2027@nyc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:GPSEC New York City
+LOCATION:Venue to be announced\, New York City
+URL:https://go.guidepointsecurity.com/GPSEC-NYC.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:international-conference-on-cyber-security-iccs-2027@nyc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270624
+SUMMARY:International Conference on Cyber Security (ICCS)
+LOCATION:Fordham University\, Lincoln Center\, Manhattan
+URL:https://www.fordham.edu/gabelli-school-of-business/faculty/research-ce
+ nters/center-for-professional-accounting-practices/news-and-events/future
+ -events/the-international-conference-on-cyber-security/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hope-2027@nyc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270816
+SUMMARY:HOPE
+LOCATION:The New Yorker Hotel\, Manhattan
+URL:https://www.hope.net/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-official-cybersecurity-summit-new-york-fall-2027@nyc-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:The Official Cybersecurity Summit: New York (fall)
+LOCATION:Sheraton New York Times Square\, Manhattan
+URL:https://cybersecuritysummit.com/summits/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
