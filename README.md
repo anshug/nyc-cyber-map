@@ -94,76 +94,76 @@ For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github
 
 **AI security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Runlayer](https://runlayer.com) | [New York](https://runlayer.com/privacy) | [LinkedIn](https://www.linkedin.com/company/runlayer/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Runlayer](https://runlayer.com) | [New York](https://runlayer.com/privacy) | [LinkedIn](https://www.linkedin.com/company/runlayer/) |
 
 **Application security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Oligo Security](https://oligo.security) | [New York](https://oligo.security/contact-us) | [LinkedIn](https://www.linkedin.com/company/oligo-security/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Oligo Security](https://oligo.security) | [New York](https://oligo.security/contact-us) | [LinkedIn](https://www.linkedin.com/company/oligo-security/) |
 
 **Blockchain security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Chainalysis](https://chainalysis.com) | [New York](https://chainalysis.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/chainalysis/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Chainalysis](https://chainalysis.com) | [New York](https://chainalysis.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/chainalysis/) |
 
 **Data security and privacy (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [BigID](https://bigid.com) | [New York](https://bigid.com/contact) | [LinkedIn](https://www.linkedin.com/company/bigid/) | - |
-| [Cyera](https://cyera.com) | [New York](https://cyera.com/contact) | [LinkedIn](https://www.linkedin.com/company/cyera/) | - |
-| [Sentra](https://sentra.io) | [New York](https://sentra.io/contact) | [LinkedIn](https://www.linkedin.com/company/sentra-io/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [BigID](https://bigid.com) | [New York](https://bigid.com/contact) | [LinkedIn](https://www.linkedin.com/company/bigid/) |
+| [Cyera](https://cyera.com) | [New York](https://cyera.com/contact) | [LinkedIn](https://www.linkedin.com/company/cyera/) |
+| [Sentra](https://sentra.io) | [New York](https://sentra.io/contact) | [LinkedIn](https://www.linkedin.com/company/sentra-io/) |
 
 **Fraud and identity verification (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [CLEAR](https://www.clearme.com) | [New York](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001856314&type=10-K) | [LinkedIn](https://www.linkedin.com/company/clear-by-alclear-llc/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [CLEAR](https://www.clearme.com) | [New York](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001856314&type=10-K) | [LinkedIn](https://www.linkedin.com/company/clear-by-alclear-llc/) |
 
 **Governance, risk and compliance (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Complyance](https://complyance.com) | [New York](https://complyance.com/contact) | [LinkedIn](https://www.linkedin.com/company/complyancehq/) | - |
-| [SecurityScorecard](https://securityscorecard.com) | [New York](https://securityscorecard.com/contact) | [LinkedIn](https://www.linkedin.com/company/security-scorecard/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Complyance](https://complyance.com) | [New York](https://complyance.com/contact) | [LinkedIn](https://www.linkedin.com/company/complyancehq/) |
+| [SecurityScorecard](https://securityscorecard.com) | [New York](https://securityscorecard.com/contact) | [LinkedIn](https://www.linkedin.com/company/security-scorecard/) |
 
 **Human risk and awareness (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Adaptive Security](https://adaptivesecurity.com) | [New York](https://adaptivesecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/adaptivesecurity/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Adaptive Security](https://adaptivesecurity.com) | [New York](https://adaptivesecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/adaptivesecurity/) |
 
 **Identity and access (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Dashlane](https://dashlane.com) | [New York](https://dashlane.com/privacy) | [LinkedIn](https://www.linkedin.com/company/dashlane/) | - |
-| [Linx Security](https://www.linx.security) | [New York](https://www.linx.security/contact) | [LinkedIn](https://www.linkedin.com/company/linx-security/) | - |
-| [Semperis](https://semperis.com) | [Hoboken, NJ](https://semperis.com/contact) | [LinkedIn](https://www.linkedin.com/company/semperis/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Dashlane](https://dashlane.com) | [New York](https://dashlane.com/privacy) | [LinkedIn](https://www.linkedin.com/company/dashlane/) |
+| [Linx Security](https://www.linx.security) | [New York](https://www.linx.security/contact) | [LinkedIn](https://www.linkedin.com/company/linx-security/) |
+| [Semperis](https://semperis.com) | [Hoboken, NJ](https://semperis.com/contact) | [LinkedIn](https://www.linkedin.com/company/semperis/) |
 
 **Industrial and device security (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Claroty](https://claroty.com) | [New York](https://claroty.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/claroty/) | - |
-| [iVerify](https://iverify.com) | [Long Island City](https://iverify.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/iverify-mobile-edr/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Claroty](https://claroty.com) | [New York](https://claroty.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/claroty/) |
+| [iVerify](https://iverify.com) | [Long Island City](https://iverify.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/iverify-mobile-edr/) |
 
 **Threat intelligence (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Dataminr](https://dataminr.com) | [New York](https://dataminr.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/dataminr/) | - |
-| [Outtake](https://outtake.ai) | [Brooklyn](https://outtake.ai/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/outtakeai/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Dataminr](https://dataminr.com) | [New York](https://dataminr.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/dataminr/) |
+| [Outtake](https://outtake.ai) | [Brooklyn](https://outtake.ai/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/outtakeai/) |
 
 **Vulnerability and exposure management (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Axonius](https://axonius.com) | [New York](https://axonius.com/contact) | [LinkedIn](https://www.linkedin.com/company/axonius/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Axonius](https://axonius.com) | [New York](https://axonius.com/contact) | [LinkedIn](https://www.linkedin.com/company/axonius/) |
 
 ## Service providers with headquarters in the New York City area
 
@@ -171,29 +171,29 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 
 **Incident response (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Kroll](https://www.kroll.com) | [New York](https://www.kroll.com/en/contact-us) | [LinkedIn](https://www.linkedin.com/company/kroll/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Kroll](https://www.kroll.com) | [New York](https://www.kroll.com/en/contact-us) | [LinkedIn](https://www.linkedin.com/company/kroll/) |
 
 **Managed security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [BlueVoyant](https://bluevoyant.com) | [New York](https://bluevoyant.com/contact) | [LinkedIn](https://www.linkedin.com/company/bluevoyant/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [BlueVoyant](https://bluevoyant.com) | [New York](https://bluevoyant.com/contact) | [LinkedIn](https://www.linkedin.com/company/bluevoyant/) |
 
 **Penetration testing and application security (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [CertiK](https://certik.com) | [New York](https://certik.com/company/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/certik/) | - |
-| [Include Security](https://includesecurity.com) | [Brooklyn](https://includesecurity.com) | [LinkedIn](https://www.linkedin.com/company/include-security-llc/) | - |
-| [Trail of Bits](https://trailofbits.com) | [New York](https://trailofbits.com/contact) | [LinkedIn](https://www.linkedin.com/company/trail-of-bits/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [CertiK](https://certik.com) | [New York](https://certik.com/company/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/certik/) |
+| [Include Security](https://includesecurity.com) | [Brooklyn](https://includesecurity.com) | [LinkedIn](https://www.linkedin.com/company/include-security-llc/) |
+| [Trail of Bits](https://trailofbits.com) | [New York](https://trailofbits.com/contact) | [LinkedIn](https://www.linkedin.com/company/trail-of-bits/) |
 
 **Security consulting (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Elteni](https://elteni.com) | [Garden City Park](https://elteni.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/elteni/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Elteni](https://elteni.com) | [Garden City Park](https://elteni.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/elteni/) |
 
 ## Other city maps
 
