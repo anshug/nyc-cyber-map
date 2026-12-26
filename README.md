@@ -90,7 +90,7 @@ For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github
 
 ## Companies with headquarters in the New York City area
 
-[Search and filter them on the website](https://anshug.github.io/nyc-cyber-map/companies/). The city links to its source: the company's own site or its SEC filings. Companies known to have been acquired are left out. The list is not complete, so please [suggest one that is missing](https://github.com/anshug/nyc-cyber-map/issues).
+[Search and filter them on the website](https://anshug.github.io/nyc-cyber-map/companies/). The city links to its source: the company's own site or its SEC filings. Companies known to have been acquired are left out. The list is not complete, so please [suggest one that is missing](https://github.com/anshug/nyc-cyber-map/issues/new/choose).
 
 **AI security (1)**
 
@@ -209,7 +209,7 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 
 ## Add or correct an entry
 
-[Open an issue](https://github.com/anshug/nyc-cyber-map/issues) with the community or company name, the change and a public link that supports it. For a pull request, edit the CSV files and run `python3 build.py`, which rebuilds this README, the web pages and the calendar file.
+[Open an issue](https://github.com/anshug/nyc-cyber-map/issues/new/choose) with the community or company name, the change and a public link that supports it. See [CONTRIBUTING.md](CONTRIBUTING.md) for what can be listed. For a pull request, edit the CSV files and run `python3 build.py`, which rebuilds this README, the web pages and the calendar file.
 
 Listed as an officer and want your entry changed or removed? Open an issue and it will be updated.
 
