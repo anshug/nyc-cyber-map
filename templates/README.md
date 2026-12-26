@@ -1,4 +1,4 @@
-![NYC Cyber Map: security communities, conferences and companies in the New York City area. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
+![NYC Cyber Map: security communities, conferences and companies in the New York City area, with an illustration of the Brooklyn Bridge and the Manhattan skyline. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
 
 # NYC Cyber Map
 
