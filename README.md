@@ -171,29 +171,29 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 
 **Incident response (1)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [Kroll](https://www.kroll.com) | [New York](https://www.kroll.com/en/contact-us) | [LinkedIn](https://www.linkedin.com/company/kroll/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [Kroll](https://www.kroll.com) | [New York](https://www.kroll.com/en/contact-us) | [LinkedIn](https://www.linkedin.com/company/kroll/) | [Jules Kroll](https://www.linkedin.com/in/jules-b-kroll-376a4320b/), Founder (no longer with the firm) |
 
 **Managed security (1)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [BlueVoyant](https://bluevoyant.com) | [New York](https://bluevoyant.com/contact) | [LinkedIn](https://www.linkedin.com/company/bluevoyant/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [BlueVoyant](https://bluevoyant.com) | [New York](https://bluevoyant.com/contact) | [LinkedIn](https://www.linkedin.com/company/bluevoyant/) | [Jim Rosenthal](https://www.linkedin.com/in/james-rosenthal-302076235/), Co-Founder and Chairman<br>[Tom Glocer](https://www.linkedin.com/in/tom-glocer-66729/), Co-Founder and Vice Chairman |
 
 **Penetration testing and application security (3)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [CertiK](https://certik.com) | [New York](https://certik.com/company/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/certik/) |
-| [Include Security](https://includesecurity.com) | [Brooklyn](https://includesecurity.com) | [LinkedIn](https://www.linkedin.com/company/include-security-llc/) |
-| [Trail of Bits](https://trailofbits.com) | [New York](https://trailofbits.com/contact) | [LinkedIn](https://www.linkedin.com/company/trail-of-bits/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [CertiK](https://certik.com) | [New York](https://certik.com/company/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/certik/) | [Ronghui Gu](https://www.linkedin.com/in/guronghui/), Co-Founder and CEO<br>[Zhong Shao](https://www.linkedin.com/in/zhong-shao-545b754/), Co-Founder |
+| [Include Security](https://includesecurity.com) | [Brooklyn](https://includesecurity.com) | [LinkedIn](https://www.linkedin.com/company/include-security-llc/) | [Erik Cabetas](https://www.linkedin.com/in/erik-cabetas/), Founder and Managing Partner |
+| [Trail of Bits](https://trailofbits.com) | [New York](https://trailofbits.com/contact) | [LinkedIn](https://www.linkedin.com/company/trail-of-bits/) | [Dan Guido](https://www.linkedin.com/in/danguido/), Co-Founder and CEO<br>Alexander Sotirov, Co-Founder and Co-CEO<br>[Dino Dai Zovi](https://www.linkedin.com/in/dinodaizovi/), Co-Founder (no longer with the firm) |
 
 **Security consulting (1)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [Elteni](https://elteni.com) | [Garden City Park](https://elteni.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/elteni/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [Elteni](https://elteni.com) | [Garden City Park](https://elteni.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/elteni/) | [Anand Mohabir](https://www.linkedin.com/in/amohabir/), Founder and CEO |
 
 ## Other city maps
 
@@ -205,6 +205,7 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 - [officers.csv](officers.csv): one row per officer, with the page the name came from
 - [conferences.csv](conferences.csv): one row per conference
 - [companies.csv](companies.csv) and [service-providers.csv](service-providers.csv): one row per company, with the headquarters source
+- [service-provider-founders.csv](service-provider-founders.csv): one row per founder, with the page the name came from
 - [conferences-2027.ics](https://anshug.github.io/nyc-cyber-map/conferences-2027.ics): import into Google Calendar, Outlook or Apple Calendar
 
 ## Add or correct an entry

@@ -12,7 +12,7 @@
 
 ## Data
 
-- [communities.csv](https://anshug.github.io/nyc-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/nyc-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/nyc-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/nyc-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/nyc-cyber-map/service-providers.csv)
+- [communities.csv](https://anshug.github.io/nyc-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/nyc-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/nyc-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/nyc-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/nyc-cyber-map/service-providers.csv), [service-provider-founders.csv](https://anshug.github.io/nyc-cyber-map/service-provider-founders.csv)
 - [Source on GitHub](https://github.com/anshug/nyc-cyber-map)
 
 ## Communities
@@ -74,12 +74,12 @@
 
 ## Service Providers
 
-- [BlueVoyant](https://bluevoyant.com): Managed security, New York
-- [CertiK](https://certik.com): Penetration testing and application security, New York
-- [Elteni](https://elteni.com): Security consulting, Garden City Park
-- [Include Security](https://includesecurity.com): Penetration testing and application security, Brooklyn
-- [Kroll](https://www.kroll.com): Incident response, New York
-- [Trail of Bits](https://trailofbits.com): Penetration testing and application security, New York
+- [BlueVoyant](https://bluevoyant.com): Managed security, New York, founded by Jim Rosenthal and Tom Glocer
+- [CertiK](https://certik.com): Penetration testing and application security, New York, founded by Ronghui Gu and Zhong Shao
+- [Elteni](https://elteni.com): Security consulting, Garden City Park, founded by Anand Mohabir
+- [Include Security](https://includesecurity.com): Penetration testing and application security, Brooklyn, founded by Erik Cabetas
+- [Kroll](https://www.kroll.com): Incident response, New York, founded by Jules Kroll
+- [Trail of Bits](https://trailofbits.com): Penetration testing and application security, New York, founded by Dan Guido and Alexander Sotirov and Dino Dai Zovi
 
 ## Related
 
