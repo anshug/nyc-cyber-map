@@ -4,8 +4,21 @@ PRODID:-//anshug//nyc-cyber-map//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:NYC Security Conferences 2027
 BEGIN:VEVENT
+UID:forge-2027-2027@nyc-cyber-map
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:FORGE 2027
+LOCATION:Pace University\, Manhattan
+URL:https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescri
+ ption?CalendarEventKey=4f8c25b0-3950-4f74-a0f6-01a2331cb1ce&CommunityKey=
+ bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2Fnewyorkmetropolitanchapter%2
+ Fhome
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:the-official-cybersecurity-summit-new-york-winter-2027@nyc-cyber-map
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:The Official Cybersecurity Summit: New York (winter)
@@ -15,7 +28,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gpsec-new-york-city-2027@nyc-cyber-map
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:GPSEC New York City
@@ -24,8 +37,29 @@ URL:https://go.guidepointsecurity.com/GPSEC-NYC.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nullcon-new-york-2027@nyc-cyber-map
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:Nullcon New York
+LOCATION:Venue to be announced\, New York City
+URL:https://nullcon.net/event/nullcon-new-york-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-ciso-technology-leadership-summit-2027@nyc-cyber-map
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:New York CISO & Technology Leadership Summit
+LOCATION:Harvard Club of New York\, Manhattan
+URL:https://web.cvent.com/event/d22067c6-a87c-4e54-8631-e3392450768c/summa
+ ry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:international-conference-on-cyber-security-iccs-2027@nyc-cyber-map
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270624
 SUMMARY:International Conference on Cyber Security (ICCS)
@@ -36,8 +70,42 @@ URL:https://www.fordham.edu/gabelli-school-of-business/faculty/research-ce
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gartner-new-york-ciso-community-executive-summit-june-2027@nyc-cyber-m
+ ap
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Gartner New York CISO Community Executive Summit (June)
+LOCATION:Pier Sixty\, Manhattan
+URL:https://www.evanta.com/ciso/new-york/new-york-ciso-executive-summit-84
+ 81
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:njsecon-2027@nyc-cyber-map
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:NJSECON (tentative)
+LOCATION:Kean University\, Union\, NJ
+URL:https://www.kean.edu/academics/college-business-and-public-management/
+ center-cybersecurity-0/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summercon-xl-2027@nyc-cyber-map
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270711
+SUMMARY:Summercon XL
+LOCATION:Littlefield\, Lucky 13 Saloon and The Ornate Studio\, Gowanus\, B
+ rooklyn
+URL:https://summercon.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hope-2027@nyc-cyber-map
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270816
 SUMMARY:HOPE
@@ -46,13 +114,34 @@ URL:https://www.hope.net/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:secureworld-new-york-city-2027@nyc-cyber-map
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:SecureWorld New York City (tentative)
+LOCATION:New York Marriott Marquis\, Manhattan
+URL:https://www.secureworld.io/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:the-official-cybersecurity-summit-new-york-fall-2027@nyc-cyber-map
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:The Official Cybersecurity Summit: New York (fall)
 LOCATION:Sheraton New York Times Square\, Manhattan
 URL:https://cybersecuritysummit.com/summits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-new-york-ciso-community-executive-summit-november-2027@nyc-cyb
+ er-map
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Gartner New York CISO Community Executive Summit (November)
+LOCATION:Convene at 30 Hudson Yards\, Manhattan
+URL:https://www.evanta.com/ciso/new-york
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
