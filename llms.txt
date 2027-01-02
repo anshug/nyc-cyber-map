@@ -1,6 +1,6 @@
 # New York City Cyber Map
 
-> A free, open directory of the New York City cybersecurity ecosystem by Anshu Gupta: 25 security communities with organizers and activity status, 16 security conferences, 33 cybersecurity product companies and 9 service providers. Communities last checked 25 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+> A free, open directory of the New York City cybersecurity ecosystem by Anshu Gupta: 28 security communities with organizers and activity status, 27 security conferences, 43 cybersecurity product companies and 15 service providers. Communities last checked 2 January 2027. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
 
 ## Pages
 
@@ -24,7 +24,6 @@
 - [ISACA New Jersey Chapter](https://engage.isaca.org/newjerseychapter/home): status Active
 - [ISSA New York Metro Chapter](https://www.issa.nyc/): status Active
 - [WiCyS NY Metro Affiliate](https://sites.google.com/wicys.org/wicysnymetro/): status Active
-- [Women's Society of Cyberjutsu, NYC Chapter](https://womenscyberjutsu.org/group/NYC): status Active
 - [Hack Manhattan: Red Team Study Group and Locksport](https://hackmanhattan.com/): status Active
 - [NYSEC and Brooklyn NYSEC](http://nysec.io/): status Active
 - [NYC2600](https://nyc2600.net/): status Active
@@ -34,36 +33,52 @@
 - [The Sprawl](https://sprawl.nyc/): status Active
 - [CUCyber (Columbia University)](https://cucyber.cs.columbia.edu/): status Active
 - [NYU OSIRIS Lab](https://osiris.cyber.nyu.edu/): status Active
+- [Cloud Security Alliance, New York Metro Chapter](https://cloudsecurityalliance.org/chapters/new-york-metro-chapter): status Active
+- [New York Information Security Meetup (NYIS)](https://nyis.us/): status Active
+- [NJIT Cyber Security Network](https://njitcyber.com/): status Active
+- [HTCIA New York Metro Chapter](https://www.htcia.org/ny-metro/): status Active
 - [IAPP KnowledgeNet, New York](https://iapp.org/community/iapp-chapters/new-york-ny): status Quiet
+- [Women's Society of Cyberjutsu, NYC Chapter](https://womenscyberjutsu.org/group/NYC): status Quiet
+- [InfraGard New York City Metro](https://www.nym-infragard.us/): status Quiet
 - [DC212 (DEF CON Group New York City)](https://dc212.nyc/): status Quiet
 - [Empire Hacking](https://www.meetup.com/empire-hacking/): status Quiet
 - [AI Security Engineers, New York](https://www.meetup.com/ai-security-engineers-nyc/): status Quiet
 - [Google Cloud Security User Group, New York City](https://usergroups.security.googlecloudcommunity.com/new-york-city-user-group/): status Quiet
-- [InfraGard New York City Metro](https://www.nym-infragard.us/): status Unconfirmed
-- [Cloud Security Alliance, New York Metro Chapter](https://cloudsecurityalliance.org/chapters/new-york-metro-chapter): status Unconfirmed
 - [NYC Cybersecurity (Meetup)](https://www.meetup.com/nyc-cybersecurity/): status Dormant
 
 ## Conferences
 
 - [FORGE 2027](https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=4f8c25b0-3950-4f74-a0f6-01a2331cb1ce&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2Fnewyorkmetropolitanchapter%2Fhome): Jan 13, 2027, Manhattan
 - [The Official Cybersecurity Summit: New York (winter)](https://cybersecuritysummit.com/summits/): Feb 23, 2027, Manhattan
+- [CISO Insight East](https://gdsgroup.com/events/physical-summit/ciso-insight-east): Feb 23, 2027, Manhattan
+- [CISO 360 Americas](https://www.pulseconferences.com/conference/7th-ciso-360-americas-2027): Mar 9-10, 2027, New York City
+- [New York City Cybersecurity & Fraud Forum](https://cxosecurityforum.com/nyc-cybersecurity-fraud-forum/): Mar 11, 2027, New York City
 - [GPSEC New York City](https://go.guidepointsecurity.com/GPSEC-NYC.html): Apr 27, 2027, New York City
 - [Nullcon New York](https://nullcon.net/event/nullcon-new-york-2027/): May 3-7, 2027, New York City
+- [ChannelPro DEFEND New Jersey](https://events.channelpronetwork.com/2027-channelpro-defend-new-jersey/): May 3-4, 2027, Teaneck, NJ
+- [East Coast Identity World](https://www.identityworld.co/new-york/overview): May 6, 2027, Manhattan
+- [Gartner New Jersey CISO Community Executive Summit](https://www.evanta.com/ciso/new-jersey/new-jersey-ciso-executive-summit-8452): May 18, 2027, Parsippany, NJ
 - [New York CISO & Technology Leadership Summit](https://web.cvent.com/event/d22067c6-a87c-4e54-8631-e3392450768c/summary): Jun 3, 2027, Manhattan
 - [International Conference on Cyber Security (ICCS)](https://www.fordham.edu/gabelli-school-of-business/faculty/research-centers/center-for-professional-accounting-practices/news-and-events/future-events/the-international-conference-on-cyber-security/): Jun 21-23, 2027, Manhattan
 - [Gartner New York CISO Community Executive Summit (June)](https://www.evanta.com/ciso/new-york/new-york-ciso-executive-summit-8481): Jun 23, 2027, Manhattan
 - [NJSECON](https://www.kean.edu/academics/college-business-and-public-management/center-cybersecurity-0/events): Jun 24, 2027 (tentative), Union, NJ
 - [Summercon XL](https://summercon.org/2027/): Jul 9-10, 2027, Brooklyn
 - [HOPE](https://www.hope.net/): Aug 13-15, 2027, Manhattan
+- [East Coast AppSec World](https://www.appsecworld.co/new-york/overview): Sep 9, 2027, Manhattan
+- [HealthSec NYC Summit](https://ismg.events/summit/healthsec-nyc-summit/): Oct 19, 2027, New York City
+- [FinServ Cybersecurity USA Summit](https://ismg.events/summit/finserv-cybersecurity-usa-summit/): Oct 20, 2027, New York City
+- [Fraud Prevention USA Summit](https://ismg.events/summit/fraud-prevention-usa-summit/): Oct 21, 2027, New York City
 - [SecureWorld New York City](https://www.secureworld.io/events): Oct 28, 2027 (tentative), Manhattan
 - [The Official Cybersecurity Summit: New York (fall)](https://cybersecuritysummit.com/summits/): Nov 4, 2027, Manhattan
-- [Gartner New York CISO Community Executive Summit (November)](https://www.evanta.com/ciso/new-york): Nov 17, 2027, Manhattan
+- [East Coast AI + Data Security World](https://www.aidatasecurityworld.com/new-york/attend): Nov 11, 2027, Manhattan
+- [Gartner New York CISO Community Executive Summit (November)](https://www.evanta.com/ciso/new-york/new-york-ciso-executive-summit-8518): Nov 17, 2027, Manhattan
 - [BSidesNYC](https://bsidesnyc.org/): Usually mid-October; 2027 date not announced, Manhattan
 - [NY Metro Joint Cyber Security Conference](https://infosecurity.nyc/): Usually late October or early November; 2027 date not announced, Manhattan
 - [CSAW](https://www.csaw.io/): Usually mid-November; 2027 date not announced, Brooklyn
 
 ## Companies
 
+- [1Kosmos](https://www.1kosmos.com): Identity and access, Edison, NJ
 - [Adaptive Security](https://adaptivesecurity.com): Human risk and awareness, New York
 - [Alloy](https://www.alloy.com): Fraud and identity verification, New York
 - [Artemis Security](https://artemissecurity.com): Security operations, New York
@@ -74,16 +89,23 @@
 - [Chainalysis](https://chainalysis.com): Blockchain security, New York
 - [Claroty](https://claroty.com): Industrial and device security, New York
 - [CLEAR](https://www.clearme.com): Fraud and identity verification, New York
+- [Commvault](https://www.commvault.com): Data security and privacy, Tinton Falls, NJ
 - [Complyance](https://complyance.com): Governance, risk and compliance, New York
 - [Cranium AI](https://cranium.ai): AI security, Short Hills, NJ
+- [Cyberwrite](https://cyberwrite.com): Governance, risk and compliance, New York
+- [Cycode](https://cycode.com): Application security, New York
 - [Cyera](https://cyera.com): Data security and privacy, New York
+- [Cylera](https://cylera.com): Industrial and device security, New York
 - [Dashlane](https://dashlane.com): Identity and access, New York
 - [Dataminr](https://dataminr.com): Threat intelligence, New York
 - [Deep Instinct](https://www.deepinstinct.com): Endpoint security, New York
 - [Frame Security](https://framesecurity.com): Human risk and awareness, New York
+- [Fraud.net](https://www.fraud.net): Fraud and identity verification, New York
 - [HUMAN Security](https://www.humansecurity.com): Fraud and identity verification, New York
+- [HYPR](https://www.hypr.com): Identity and access, Holmdel, NJ
 - [iVerify](https://iverify.com): Industrial and device security, Long Island City
 - [Jericho Security](https://www.jerichosecurity.com): Human risk and awareness, New York
+- [Konvu](https://konvu.com): Application security, New York
 - [Linx Security](https://www.linx.security): Identity and access, New York
 - [Morphisec](https://www.morphisec.com): Endpoint security, New York
 - [Noma Security](https://noma.security): AI security, New York
@@ -95,18 +117,26 @@
 - [SecurityScorecard](https://securityscorecard.com): Governance, risk and compliance, New York
 - [Semperis](https://semperis.com): Identity and access, Hoboken, NJ
 - [Sentra](https://sentra.io): Data security and privacy, New York
+- [Teleskope](https://www.teleskope.ai): Data security and privacy, New York
 - [ThreatModeler](https://www.threatmodeler.ai): Application security, Jersey City, NJ
 - [Vicarius](https://www.vicarius.io): Vulnerability and exposure management, New York
+- [Zip Security](https://www.zipsec.com): Endpoint security, New York
 
 ## Service Providers
 
 - [BlueVoyant](https://bluevoyant.com): Managed security, New York, founded by Jim Rosenthal and Tom Glocer
 - [CertiK](https://certik.com): Penetration testing and application security, New York, founded by Ronghui Gu and Zhong Shao
 - [Elteni](https://elteni.com): Security consulting, Garden City Park, founded by Anand Mohabir
+- [Grid32](https://www.grid32.com): Penetration testing and application security, Jersey City, NJ
 - [Harbor IT](https://harborit.com): Managed IT and security, New York, founded by Johnny Lieberman
 - [Include Security](https://includesecurity.com): Penetration testing and application security, Brooklyn, founded by Erik Cabetas
+- [Intrinsic Technology Group](https://intrinsicamerica.com): Managed IT and security, New York
+- [IT Vortex](https://www.theitvortex.com): Managed IT and security, Paramus, NJ
+- [K2 Integrity](https://www.k2integrity.com): Security consulting, New York, founded by Jeremy Kroll and Jules Kroll
 - [Kroll](https://www.kroll.com): Incident response, New York, founded by Jules Kroll
+- [NAKA](https://nakatech.com): Managed IT and security, Central Islip, founded by Anil Jagtiani
 - [NopalCyber](https://www.nopalcyber.com): Managed security, New York
+- [Noviant](https://www.noviant.com): Managed IT and security, New York
 - [Thoropass](https://www.thoropass.com): Audit and compliance, New York, founded by Sam Li and Eva Pittas and Austin Ogilvie
 - [Trail of Bits](https://trailofbits.com): Penetration testing and application security, New York, founded by Dan Guido and Alexander Sotirov and Dino Dai Zovi
 

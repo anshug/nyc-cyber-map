@@ -41,13 +41,13 @@ For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github
 
 ## Companies with headquarters in the New York City area
 
-[Search and filter them on the website](https://anshug.github.io/nyc-cyber-map/companies/). The city links to its source: the company's own site or its SEC filings. Companies known to have been acquired are left out. The list is not complete, so please [suggest one that is missing](https://github.com/anshug/nyc-cyber-map/issues/new/choose).
+[Search and filter them on the website](https://anshug.github.io/nyc-cyber-map/companies/). Each source is the company's own site or an SEC filing. "Published address" means the page gives a local address but does not call it a headquarters. Companies known to have been acquired are left out. The list is not complete, so please [suggest one that is missing](https://github.com/anshug/nyc-cyber-map/issues/new/choose).
 
 {{MD_COMPANIES}}
 
 ## Service providers with headquarters in the New York City area
 
-Fixin Security is run by Anshu Gupta, who curates this list.
+Anshu Gupta, who curates this list, also runs Fixin Security. It is not included here.
 
 {{MD_SERVICES}}
 
@@ -72,6 +72,8 @@ Listed as an officer and want your entry changed or removed? Open an issue and i
 
 ## Things to know
 
+- The New York City area means the New York-Newark-Jersey City metro area: the five boroughs, Long Island, Westchester and nearby New York counties, and northern and central New Jersey. Connecticut is not included.
+- A last event can be a partner event, such as a joint conference. Its name or the notes say so.
 - Boards change, often in January. Check the community's own page before you contact someone.
 - Dates and venues change. Confirm on the official site before you travel.
 - A listing is not an endorsement.

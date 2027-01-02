@@ -7,7 +7,7 @@ Usage: python3 build.py                      rebuild, keeping the "Checked" date
 Each community's status is worked out from last_activity and the "Checked" date,
 then saved in communities.csv, so there is no need to edit it by hand.
 """
-import csv, html, os, re, sys
+import calendar, csv, html, os, re, sys
 from datetime import date, datetime, timedelta
 
 CHECKED = sys.argv[1] if len(sys.argv) > 1 else re.search(r"^Checked (.+)\.$", open("README.md", encoding="utf-8").read(), re.M).group(1)
@@ -15,20 +15,22 @@ read = lambda f: list(csv.DictReader(open(f, encoding="utf-8")))
 comms, officers, confs = read("communities.csv"), read("officers.csv"), read("conferences.csv")
 E = html.escape
 MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+NYC = {"New York", "New York City", "Manhattan", "Brooklyn", "Manhattan and Brooklyn", "Long Island City", "New York City and Long Island"}  # searchable as "nyc"
 STATUS = ["Active", "Quiet", "Unconfirmed", "Dormant"]
 ids = [c["id"] for c in comms]
 assert len(ids) == len(set(ids)) and all(o["community_id"] in ids for o in officers)
 
 def months_before(d, k):
     y, m = divmod(d.year * 12 + d.month - 1 - k, 12)
-    return date(y, m + 1, min(d.day, 28))
+    return date(y, m + 1, min(d.day, calendar.monthrange(y, m + 1)[1]))
 
 def status(last, checked):
     """Active: event in the last 4 months. Quiet: 4 to 12 months ago. Dormant: over 2 years ago. Otherwise Unconfirmed."""
     if not last: return "Unconfirmed"
     d = date.fromisoformat(last if len(last) == 10 else last + "-28")
+    if d > checked: raise SystemExit(f"last_activity {last} is after the checked date {checked}")
     return ("Active" if d >= months_before(checked, 4) else "Quiet" if d >= months_before(checked, 12)
-            else "Unconfirmed" if d >= months_before(checked, 24) else "Dormant")
+            else "Unconfirmed" if d > months_before(checked, 24) else "Dormant")
 
 for c in comms: c["status"] = status(c["last_activity"], datetime.strptime(CHECKED, "%d %B %Y").date())
 with open("communities.csv", "w", encoding="utf-8", newline="") as f:
@@ -83,7 +85,7 @@ def activity_md(c):
     return top + (f'<details><summary>Details</summary>{"<br>".join(parts)}</details>' if parts else "")
 def people_md(c):
     t = team[c["id"]]
-    if not t: return "None published"
+    if not t: return "Not listed here"
     s = "<br>".join(map(person_md, t[:3]))
     if len(t) > 3: s += f"<details><summary>{len(t)-3} more</summary>" + "<br>".join(map(person_ht, t[3:])) + "</details>"
     return s
@@ -105,22 +107,22 @@ def co_md(f, people=False):
     out = ""
     for k in sorted({c["category"] for c in f}):
         rs = [c for c in f if c["category"] == k]
-        out += f"**{k} ({len(rs)})**\n\n| Company | City | LinkedIn |{" Founders |" if people else ""}\n|---|---|---|{"---|" if people else ""}\n"
-        out += "".join(f'| [{c["name"]}]({c["website"]}) | [{c["city"]}]({c["hq_source"]}) | {ml("LinkedIn", c["linkedin"]) if c["linkedin"] else "-"} |{" " + ("<br>".join(person_md_f(p) for p in founded(c)) or "-") + " |" if people else ""}\n' for c in rs) + "\n"
+        out += f"**{k} ({len(rs)})**\n\n| Company | City | Headquarters source | LinkedIn |{" Founders |" if people else ""}\n|---|---|---|---|{"---|" if people else ""}\n"
+        out += "".join(f'| [{c["name"]}]({c["website"]}) | {c["city"]} | [{c["hq_basis"]}]({c["hq_source"]}) | {ml("LinkedIn", c["linkedin"]) if c["linkedin"] else "-"} |{" " + ("<br>".join(person_md_f(p) for p in founded(c)) or "-") + " |" if people else ""}\n' for c in rs) + "\n"
     return out.rstrip()
 
 # Web page
 hl = lambda t, u: f'<a href="{E(u)}">{E(t)}</a>' if u else E(t)
 def people_page(c):
     t = team[c["id"]]
-    if not t: return '<span class="none">None published</span>'
+    if not t: return '<span class="none">Not listed here</span>'
     li = lambda x: "<ul>" + "".join(f"<li>{person_ht(o)}</li>" for o in x) + "</ul>"
     s = li(t[:3])
     if len(t) > 3: s += f'<details><summary>{len(t)-3} more</summary>{li(t[3:])}</details>'
     return s
 rows = ""
 for c in comms:
-    find = " ".join([c[k] for k in ("name", "type", "region", "description", "notes", "who_can_join")] + [o["name"] for o in team[c["id"]]]).lower()
+    find = " ".join([c[k] for k in ("name", "type", "region", "description", "notes", "who_can_join", "meets", "last_event")] + ["nyc" if c["region"] in NYC else ""] + [o["name"] for o in team[c["id"]]]).lower()
     act = activity(c, hl)
     cell = lambda label, body, k="": f'<td data-l="{label}"{f" class={k}" if k else ""}>{body}</td>'
     none = '<span class="none">None found</span>'
@@ -134,7 +136,7 @@ for c in comms:
 def co_rows(f, people=False):
     out = ""
     for c in f:
-        q = " ".join([c[k] for k in ("name", "city", "category", "notes")] + [p["name"] for p in founded(c) if people]).lower()
+        q = " ".join([c[k] for k in ("name", "city", "category", "notes")] + ["nyc" if c["city"] in NYC else ""] + [p["name"] for p in founded(c) if people]).lower()
         cell = lambda label, body, k="": f'<td data-l="{label}"{f" class={k}" if k else ""}>{body}</td>'
         out += (f'<tr data-s="{E(c["city"])}" data-t="{E(c["category"])}" data-q="{E(q)}"><th scope="row"><span class="nm">{E(c["name"])}</span>'
             + (f'<span class="rg">{E(c["notes"])}</span>' if c["notes"] else "") + "</th>" + cell("City", E(c["city"])) + cell("Category", E(c["category"]))
@@ -164,16 +166,19 @@ for src, out in (("templates/README.md", "README.md"), ("templates/home.html", "
 # Calendar
 esc = lambda s: s.replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;")
 def fold(l):
-    out = l[:74]; l = l[74:]
-    while l: out += "\r\n " + l[:73]; l = l[73:]
-    return out
+    """Fold at 75 bytes, as RFC 5545 asks, without splitting a character."""
+    out, line = [], ""
+    for ch in l:
+        if len((line + ch).encode()) > 75: out.append(line); line = " "
+        line += ch
+    return "\r\n".join(out + [line])
 ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//anshug//nyc-cyber-map//EN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:NYC Security Conferences 2027"]
 for r in confs:
     if not r["start"]: continue
     slug = re.sub(r"[^a-z0-9]+", "-", r["name"].lower()).strip("-")
-    ics += ["BEGIN:VEVENT", f"UID:{slug}-2027@nyc-cyber-map", f"DTSTAMP:{date.today():%Y%m%d}T000000Z",
+    ics += ["BEGIN:VEVENT", f"UID:{slug}-2027@nyc-cyber-map", f"DTSTAMP:{datetime.strptime(CHECKED, "%d %B %Y"):%Y%m%d}T000000Z",
             f'DTSTART;VALUE=DATE:{date.fromisoformat(r["start"]):%Y%m%d}', f'DTEND;VALUE=DATE:{date.fromisoformat(r["end"])+timedelta(1):%Y%m%d}',
-            "SUMMARY:" + esc(r["name"] + (f' ({r["when"]})' if r["when"] else "")), "LOCATION:" + esc(", ".join(x for x in (r["venue"], r["city"]) if x)), "URL:" + r["url"], "TRANSP:TRANSPARENT", "END:VEVENT"]
+            "SUMMARY:" + esc(r["name"] + (f' ({r["when"]})' if r["when"] else "")), "LOCATION:" + esc(", ".join(x for x in (r["venue"], r["city"]) if x)), "URL:" + r["url"], "STATUS:" + ("TENTATIVE" if r["when"] == "tentative" else "CONFIRMED"), "TRANSP:TRANSPARENT", "END:VEVENT"]
 ics.append("END:VCALENDAR")
 open("conferences-2027.ics", "w", encoding="utf-8", newline="").write("\r\n".join(map(fold, ics)) + "\r\n")
 # Sitemap for search engines

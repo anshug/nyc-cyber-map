@@ -1,10 +1,16 @@
 name,city,category,website,linkedin,hq_source,hq_basis,notes
-BlueVoyant,New York,Managed security,https://bluevoyant.com,https://www.linkedin.com/company/bluevoyant/,https://bluevoyant.com/contact,Stated headquarters,
+BlueVoyant,New York,Managed security,https://bluevoyant.com,https://www.linkedin.com/company/bluevoyant/,https://www.bluevoyant.com/company,Stated headquarters,
 CertiK,New York,Penetration testing and application security,https://certik.com,https://www.linkedin.com/company/certik/,https://certik.com/company/privacy-policy,Stated headquarters,
 Elteni,Garden City Park,Security consulting,https://elteni.com,https://www.linkedin.com/company/elteni/,https://elteni.com/contact-us,Published address,
+Grid32,"Jersey City, NJ",Penetration testing and application security,https://www.grid32.com,https://www.linkedin.com/company/grid32-cybersecurity/,https://www.grid32.com/services/network-penetration-testing/,Stated headquarters,
 Harbor IT,New York,Managed IT and security,https://harborit.com,https://www.linkedin.com/company/harbor-it/,https://harborit.com/contact-us/,Published address,
 Include Security,Brooklyn,Penetration testing and application security,https://includesecurity.com,https://www.linkedin.com/company/include-security-llc/,https://includesecurity.com,Stated headquarters,
-Kroll,New York,Incident response,https://www.kroll.com,https://www.linkedin.com/company/kroll/,https://www.kroll.com/en/contact-us,Stated headquarters,
+Intrinsic Technology Group,New York,Managed IT and security,https://intrinsicamerica.com,https://www.linkedin.com/company/intrinsic-tech-group/,https://intrinsicamerica.com/about,Stated headquarters,
+IT Vortex,"Paramus, NJ",Managed IT and security,https://www.theitvortex.com,https://www.linkedin.com/company/it-vortex-llc/,https://www.theitvortex.com/about/,Stated headquarters,
+K2 Integrity,New York,Security consulting,https://www.k2integrity.com,https://www.linkedin.com/company/k2integrity/,https://www.k2integrity.com/en/about-us/our-story/,Stated headquarters,Risk advisory firm with a dedicated security practice.
+Kroll,New York,Incident response,https://www.kroll.com,https://www.linkedin.com/company/kroll/,https://www.kroll.com/en/contact-us,Stated headquarters,"Formerly Duff & Phelps, which bought the original Kroll in 2018 and took its name."
+NAKA,Central Islip,Managed IT and security,https://nakatech.com,https://www.linkedin.com/company/naka-tech/,https://nakatech.com/about-naka/,Stated headquarters,
 NopalCyber,New York,Managed security,https://www.nopalcyber.com,https://www.linkedin.com/company/nopalcyber/,https://www.nopalcyber.com/contact,Published address,
+Noviant,New York,Managed IT and security,https://www.noviant.com,https://www.linkedin.com/company/noviant/,https://www.noviant.com/about,Stated headquarters,
 Thoropass,New York,Audit and compliance,https://www.thoropass.com,https://www.linkedin.com/company/thoropass/,https://www.thoropass.com/privacy-policy,Published address,
-Trail of Bits,New York,Penetration testing and application security,https://trailofbits.com,https://www.linkedin.com/company/trail-of-bits/,https://trailofbits.com/contact,Stated headquarters,
+Trail of Bits,New York,Penetration testing and application security,https://trailofbits.com,https://www.linkedin.com/company/trail-of-bits/,https://trailofbits.com/privacy-policy,Stated headquarters,
