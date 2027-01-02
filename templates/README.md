@@ -35,7 +35,7 @@ Select **About** under a name for what the community does, when it meets and who
 
 {{MD_CONFERENCES}}
 
-HOPE and Summercon are the long-running hacker conferences here. BSides Connecticut, in Fairfield, usually runs in late September.
+HOPE and Summercon are the long-running hacker conferences here. BSides Connecticut, in Fairfield, usually runs in late September. SANS runs a [training week in Manhattan](https://www.sans.org/cyber-security-training-events/new-york-city-2027) on August 9-14, 2027.
 
 For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github.com/anshug/global-cybersecurity-conferences).
 

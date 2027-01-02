@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/anshug/nyc-cyber-map)](https://github.com/anshug/nyc-cyber-map/stargazers)
 
-**21 cybersecurity and privacy communities in the New York City area, with their officers, links and last known activity, plus 9 local conferences, 18 product companies and 6 service providers.** For anyone looking for a local chapter, a meetup, a speaking slot, a vendor or an employer.
+**21 cybersecurity and privacy communities in the New York City area, with their officers, links and last known activity, plus 10 local conferences, 23 product companies and 8 service providers.** For anyone looking for a local chapter, a meetup, a speaking slot, a vendor or an employer.
 
 **[Website](https://anshug.github.io/nyc-cyber-map/)** | [Communities, with search and filters](https://anshug.github.io/nyc-cyber-map/communities/) | [Conferences](https://anshug.github.io/nyc-cyber-map/conferences/) | [Companies](https://anshug.github.io/nyc-cyber-map/companies/) | [Service providers](https://anshug.github.io/nyc-cyber-map/service-providers/) | [Calendar file (.ics)](https://anshug.github.io/nyc-cyber-map/conferences-2027.ics) | [Add or correct an entry](#add-or-correct-an-entry)
 
@@ -83,8 +83,9 @@ Select **About** under a name for what the community does, when it meets and who
 | [**BSidesNYC**](https://bsidesnyc.org/) | Usually mid-October; 2027 date not announced | Manhattan | - | Volunteer-run community conference. |
 | [**SecureWorld New York City**](https://events.secureworld.io/) | Usually late October; 2027 date not announced | Manhattan | - | One-day regional conference with an exhibit hall. |
 | [**NY Metro Joint Cyber Security Conference**](https://infosecurity.nyc/) | Usually late October or early November; 2027 date not announced | Manhattan | - | Run jointly by local chapters, including ISSA, ISACA, ISC2, OWASP and InfraGard. |
+| [**CSAW**](https://www.csaw.io/) | Usually mid-November; 2027 date not announced | Brooklyn | - | Student-run cybersecurity competitions and conference at New York University. |
 
-HOPE and Summercon are the long-running hacker conferences here. BSides Connecticut, in Fairfield, usually runs in late September.
+HOPE and Summercon are the long-running hacker conferences here. BSides Connecticut, in Fairfield, usually runs in late September. SANS runs a [training week in Manhattan](https://www.sans.org/cyber-security-training-events/new-york-city-2027) on August 9-14, 2027.
 
 For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github.com/anshug/global-cybersecurity-conferences).
 
@@ -118,17 +119,27 @@ For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github
 | [Cyera](https://cyera.com) | [New York](https://cyera.com/contact) | [LinkedIn](https://www.linkedin.com/company/cyera/) |
 | [Sentra](https://sentra.io) | [New York](https://sentra.io/contact) | [LinkedIn](https://www.linkedin.com/company/sentra-io/) |
 
-**Fraud and identity verification (1)**
+**Endpoint security (2)**
+
+| Company | City | LinkedIn |
+|---|---|---|
+| [Deep Instinct](https://www.deepinstinct.com) | [New York](https://www.deepinstinct.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/deep-instinct/) |
+| [Morphisec](https://www.morphisec.com) | [New York](https://www.morphisec.com/contact-us/) | [LinkedIn](https://www.linkedin.com/company/morphisec/) |
+
+**Fraud and identity verification (3)**
 
 | Company | City | LinkedIn |
 |---|---|---|
 | [CLEAR](https://www.clearme.com) | [New York](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001856314&type=10-K) | [LinkedIn](https://www.linkedin.com/company/clear-by-alclear-llc/) |
+| [HUMAN Security](https://www.humansecurity.com) | [New York](https://www.humansecurity.com/privacy-policy/) | [LinkedIn](https://www.linkedin.com/company/humansecurityinc/) |
+| [Prove](https://www.prove.com) | [New York](https://www.prove.com/legal/overview) | [LinkedIn](https://www.linkedin.com/company/proveidentity/) |
 
-**Governance, risk and compliance (2)**
+**Governance, risk and compliance (3)**
 
 | Company | City | LinkedIn |
 |---|---|---|
 | [Complyance](https://complyance.com) | [New York](https://complyance.com/contact) | [LinkedIn](https://www.linkedin.com/company/complyancehq/) |
+| [Panorays](https://panorays.com) | [New York](https://panorays.com/request-a-demo/) | [LinkedIn](https://www.linkedin.com/company/panorays/) |
 | [SecurityScorecard](https://securityscorecard.com) | [New York](https://securityscorecard.com/contact) | [LinkedIn](https://www.linkedin.com/company/security-scorecard/) |
 
 **Human risk and awareness (1)**
@@ -175,11 +186,18 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 |---|---|---|---|
 | [Kroll](https://www.kroll.com) | [New York](https://www.kroll.com/en/contact-us) | [LinkedIn](https://www.linkedin.com/company/kroll/) | [Jules Kroll](https://www.linkedin.com/in/jules-b-kroll-376a4320b/), Founder (no longer with the firm) |
 
-**Managed security (1)**
+**Managed IT and security (1)**
+
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [Harbor IT](https://harborit.com) | [New York](https://harborit.com/contact-us/) | [LinkedIn](https://www.linkedin.com/company/harbor-it/) | [Johnny Lieberman](https://www.linkedin.com/in/johnny-lieberman-47bb24109/), Founder and CEO |
+
+**Managed security (2)**
 
 | Company | City | LinkedIn | Founders |
 |---|---|---|---|
 | [BlueVoyant](https://bluevoyant.com) | [New York](https://bluevoyant.com/contact) | [LinkedIn](https://www.linkedin.com/company/bluevoyant/) | [Jim Rosenthal](https://www.linkedin.com/in/james-rosenthal-302076235/), Co-Founder and Chairman<br>[Tom Glocer](https://www.linkedin.com/in/tom-glocer-66729/), Co-Founder and Vice Chairman |
+| [NopalCyber](https://www.nopalcyber.com) | [New York](https://www.nopalcyber.com/contact) | [LinkedIn](https://www.linkedin.com/company/nopalcyber/) | - |
 
 **Penetration testing and application security (3)**
 

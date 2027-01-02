@@ -1,6 +1,6 @@
 # New York City Cyber Map
 
-> A free, open directory of the New York City cybersecurity ecosystem by Anshu Gupta: 21 security communities with organizers and activity status, 9 security conferences, 18 cybersecurity product companies and 6 service providers. Communities last checked 25 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+> A free, open directory of the New York City cybersecurity ecosystem by Anshu Gupta: 21 security communities with organizers and activity status, 10 security conferences, 23 cybersecurity product companies and 8 service providers. Communities last checked 25 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
 
 ## Pages
 
@@ -50,6 +50,7 @@
 - [BSidesNYC](https://bsidesnyc.org/): Usually mid-October; 2027 date not announced, Manhattan
 - [SecureWorld New York City](https://events.secureworld.io/): Usually late October; 2027 date not announced, Manhattan
 - [NY Metro Joint Cyber Security Conference](https://infosecurity.nyc/): Usually late October or early November; 2027 date not announced, Manhattan
+- [CSAW](https://www.csaw.io/): Usually mid-November; 2027 date not announced, Brooklyn
 
 ## Companies
 
@@ -63,10 +64,15 @@
 - [Cyera](https://cyera.com): Data security and privacy, New York
 - [Dashlane](https://dashlane.com): Identity and access, New York
 - [Dataminr](https://dataminr.com): Threat intelligence, New York
+- [Deep Instinct](https://www.deepinstinct.com): Endpoint security, New York
+- [HUMAN Security](https://www.humansecurity.com): Fraud and identity verification, New York
 - [iVerify](https://iverify.com): Industrial and device security, Long Island City
 - [Linx Security](https://www.linx.security): Identity and access, New York
+- [Morphisec](https://www.morphisec.com): Endpoint security, New York
 - [Oligo Security](https://oligo.security): Application security, New York
 - [Outtake](https://outtake.ai): Threat intelligence, Brooklyn
+- [Panorays](https://panorays.com): Governance, risk and compliance, New York
+- [Prove](https://www.prove.com): Fraud and identity verification, New York
 - [Runlayer](https://runlayer.com): AI security, New York
 - [SecurityScorecard](https://securityscorecard.com): Governance, risk and compliance, New York
 - [Semperis](https://semperis.com): Identity and access, Hoboken, NJ
@@ -77,8 +83,10 @@
 - [BlueVoyant](https://bluevoyant.com): Managed security, New York, founded by Jim Rosenthal and Tom Glocer
 - [CertiK](https://certik.com): Penetration testing and application security, New York, founded by Ronghui Gu and Zhong Shao
 - [Elteni](https://elteni.com): Security consulting, Garden City Park, founded by Anand Mohabir
+- [Harbor IT](https://harborit.com): Managed IT and security, New York, founded by Johnny Lieberman
 - [Include Security](https://includesecurity.com): Penetration testing and application security, Brooklyn, founded by Erik Cabetas
 - [Kroll](https://www.kroll.com): Incident response, New York, founded by Jules Kroll
+- [NopalCyber](https://www.nopalcyber.com): Managed security, New York
 - [Trail of Bits](https://trailofbits.com): Penetration testing and application security, New York, founded by Dan Guido and Alexander Sotirov and Dino Dai Zovi
 
 ## Related
